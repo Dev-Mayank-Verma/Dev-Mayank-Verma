@@ -43,5 +43,5 @@ Terminal / CLI       ⭐⭐⭐
 Problem Solving      ⭐⭐⭐
 
 📫 Connect With Me
-📧 Email: yourmail@gmail.com
+📧 Email: verma.mayank.dev@gmail.com
 💻 GitHub: https://github.com/Dev-Mayank-Verma
