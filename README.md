@@ -1,16 +1,43 @@
-## Hi there 👋
 
-<!--
-**Dev-Mayank-Verma/Dev-Mayank-Verma** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<h1 align="center">Hi 👋, I'm Mayank Verma</h1>
 
-Here are some ideas to get you started:
+<h3 align="center">⚡ Frontend Developer | Builder | Tech Enthusiast ⚡</h3>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🚀 About Me
+
+- 🎯 Age: 15
+- 📚 Student of Class 10th
+- 💻 Passionate Frontend Developer
+- ⚡ I love building real-world web projects
+- 🚀 Focused on becoming Full Stack Developer
+
+---
+
+## 🔥 Tech Stack
+
+- HTML 🚀
+- CSS 🎨
+- JavaScript ⚡
+- Git & GitHub 🧠
+- Terminal / CLI 💻
+
+---
+
+## 🌍 Team
+
+🚀 Member of **Team ScholarVerse**
+
+> Building free educational platforms & helping students learn tech for free 🎓
+
+---
+
+## 🧠 Skills
+
+```text
+Frontend Development  ⭐⭐⭐⭐
+HTML / CSS / JS      ⭐⭐⭐⭐
+Git & GitHub         ⭐⭐⭐
+Terminal / CLI       ⭐⭐⭐
+Problem Solving      ⭐⭐⭐
