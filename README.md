@@ -41,3 +41,7 @@ HTML / CSS / JS      ⭐⭐⭐⭐
 Git & GitHub         ⭐⭐⭐
 Terminal / CLI       ⭐⭐⭐
 Problem Solving      ⭐⭐⭐
+
+📫 Connect With Me
+📧 Email: yourmail@gmail.com
+💻 GitHub: https://github.com/Dev-Mayank-Verma
